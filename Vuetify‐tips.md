@@ -23,4 +23,4 @@ To have a customized inset v-switch, here are the style classes to be changed:<b
 </style>
 ```
 ## v-text-field
-* for changing the width of the v-text-field, the best approach is to wrap it in a v-sheet element and use max-width props for the sheet to change the width of the v-text-field. 
+* for changing the width of the v-text-field, the best approach is to wrap it in a v-sheet element and use max-width props for the sheet to adjust the width of the v-text-field. 
